@@ -1,0 +1,8 @@
+services:
+  blastoise:
+    image: blastoise:0.0
+    container_name: blastoise
+    pull_policy: build
+    build:
+      context: .
+      dockerfile: Dockerfile
