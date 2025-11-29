@@ -4,6 +4,39 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="nteX8bnZUhnsTMU2kBBC-1" value="Input CLI" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="135" width="308" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="nteX8bnZUhnsTMU2kBBC-2" value="url: required" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="nteX8bnZUhnsTMU2kBBC-1">
+          <mxGeometry y="30" width="308" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nteX8bnZUhnsTMU2kBBC-3" value="requests: optional, default 1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="nteX8bnZUhnsTMU2kBBC-1">
+          <mxGeometry y="60" width="308" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nteX8bnZUhnsTMU2kBBC-4" value="concurrency: optional, default 1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="nteX8bnZUhnsTMU2kBBC-1">
+          <mxGeometry y="90" width="308" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="nteX8bnZUhnsTMU2kBBC-5" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Distribuição&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;PISO(requests/concurrency)&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;e&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;requests % concurrency&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Se mod &amp;gt; 0 distribui para as concurr - 1 porque mod é circular&lt;/font&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="48" y="326" width="274" height="173" as="geometry" />
+        </mxCell>
+        <mxCell id="nteX8bnZUhnsTMU2kBBC-6" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;Exemplo:&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;10 reqs e 3 concurr&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;PISO(10/3) = 3&lt;br&gt;&lt;br&gt;10%3 = 1&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Uma das concurr vai ter que fazer 3 + 1&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;11%3 = 2&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Distribuir adequadamente o resto&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="37" y="567" width="303" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="nteX8bnZUhnsTMU2kBBC-7" value="" style="endArrow=none;dashed=1;html=1;rounded=0;" edge="1" parent="1" source="nteX8bnZUhnsTMU2kBBC-6" target="nteX8bnZUhnsTMU2kBBC-5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="321" y="667" as="sourcePoint" />
+            <mxPoint x="371" y="617" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="nteX8bnZUhnsTMU2kBBC-9" value="&lt;span style=&quot;font-size: 18px;&quot;&gt;Validações:&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;1. requests &amp;gt;= concurrency&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="389" y="320" width="274" height="173" as="geometry" />
+        </mxCell>
+        <mxCell id="nteX8bnZUhnsTMU2kBBC-10" value="&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Relatório&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;1.&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; font-size: 18px;&quot;&gt;Tempo total gasto na execução: marcar tempo início e tempo fim e subtrair e converter&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; font-size: 18px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; font-size: 18px;&quot;&gt;2.&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; font-size: 18px;&quot;&gt;Quantidade total de requests realizados: soma atômica&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; font-size: 18px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; font-size: 18px;&quot;&gt;3.&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; font-size: 18px;&quot;&gt;Quantidade de requests com status HTTP 200: começa em 0, soma atômica.&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; font-size: 18px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; font-size: 18px;&quot;&gt;4.&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; font-size: 18px;&quot;&gt;Distribuição de outros códigos de status HTTP (como 404, 500, etc.): Map com valor atômico.&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="726" y="320" width="274" height="523" as="geometry" />
+        </mxCell>
+        <mxCell id="nteX8bnZUhnsTMU2kBBC-11" value="&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Concorrência&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 18px;&quot;&gt;Cada concorrência será uma go function separada.&lt;/span&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1063" y="305" width="274" height="523" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>

@@ -10,17 +10,17 @@ Entrada de Parâmetros via CLI:
 
 Execução do Teste:
 
-- [ ] Realizar requests HTTP para a URL especificada.
-- [ ] Distribuir os requests de acordo com o nível de concorrência definido.
-- [ ] Garantir que o número total de requests seja cumprido.
+- [x] Realizar requests HTTP para a URL especificada.
+- [x] Distribuir os requests de acordo com o nível de concorrência definido.
+- [x] Garantir que o número total de requests seja cumprido.
 
 Geração de Relatório:
 
-- [ ] Apresentar um relatório ao final dos testes contendo:
-  - [ ] Tempo total gasto na execução
-  - [ ] Quantidade total de requests realizados.
-  - [ ] Quantidade de requests com status HTTP 200.
-  - [ ] Distribuição de outros códigos de status HTTP (como 404, 500, etc.).
+- [x] Apresentar um relatório ao final dos testes contendo:
+  - [x] Tempo total gasto na execução
+  - [x] Quantidade total de requests realizados.
+  - [x] Quantidade de requests com status HTTP 200.
+  - [x] Distribuição de outros códigos de status HTTP (como 404, 500, etc.).
 
 Execução da aplicação:
 
